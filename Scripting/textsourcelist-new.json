@@ -1,0 +1,3446 @@
+{
+  "CAICheatHandler": [
+    {
+      "Alias": "ResetSkins",
+      "ReturnType": "void",
+      "Arguments": {}
+    },
+    {
+      "Alias": "SetSkinGuid",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        },
+        "arg2": {
+          "Type": "int"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    }
+  ],
+  "CAIUnitManager": [
+    {
+      "Alias": "SetDebugAddShipGUID",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    }
+  ],
+  "CActiveTradeOffer": [
+    {
+      "Alias": "GetGetBuyPriceForSingleGood",
+      "ReturnType": "int",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetGetSellPriceForSingleGood",
+      "ReturnType": "int",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    }
+  ],
+  "CAreaEcoSystemManager": [
+    {
+      "Alias": "GetAirQuality",
+      "ReturnType": "float",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetAirQualityDelta",
+      "ReturnType": "float",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetIllnessChance",
+      "ReturnType": "float",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetIslandHealth",
+      "ReturnType": "float",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetQuality",
+      "ReturnType": "float",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetQualityDelta",
+      "ReturnType": "float",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetQualityMaximum",
+      "ReturnType": "float",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetSoilQuality",
+      "ReturnType": "float",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetSoilQualityDelta",
+      "ReturnType": "float",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetWaterQuality",
+      "ReturnType": "float",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetWaterQualityDelta",
+      "ReturnType": "float",
+      "Arguments": {}
+    },
+    {
+      "Alias": "SetFeaturePaused",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "bool"
+        }
+      }
+    },
+    {
+      "Alias": "SetQuality",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": null
+        },
+        "arg2": {
+          "Type": null
+        }
+      }
+    },
+    {
+      "Alias": "SetQualityPaused",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": null
+        },
+        "arg2": {
+          "Type": null
+        }
+      }
+    }
+  ],
+  "CAreaEconomy": [
+    {
+      "Alias": "ClearIslandStorage",
+      "ReturnType": "void",
+      "Arguments": {}
+    },
+    {
+      "Alias": "SetSelectStorageGoodDebug",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    }
+  ],
+  "CAreaLoader": [
+    {
+      "Alias": "GetAreaFromContext",
+      "ReturnType": "CConstructionArea",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetIsCurrentAreaValidIsland",
+      "ReturnType": "bool",
+      "Arguments": {}
+    }
+  ],
+  "CAreaManager": [
+    {
+      "Alias": "GetEcoSystem",
+      "ReturnType": "CAreaEcoSystemManager",
+      "Arguments": {}
+    }
+  ],
+  "CAreaPopulationManager": [
+    {
+      "Alias": "GetSatisfaction_ExcludeBonusNeeds",
+      "ReturnType": "float",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetSatisfaction_IncludeBonusNeeds",
+      "ReturnType": "float",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    }
+  ],
+  "CAreaVisitors": [
+    {
+      "Alias": "GetHasVisitorPier",
+      "ReturnType": "bool",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetVisitorPierUnlocked",
+      "ReturnType": "bool",
+      "Arguments": {}
+    }
+  ],
+  "CBlueprintManager": [
+    {
+      "Alias": "GetUpgradeCanBeBuiltPicked",
+      "ReturnType": "bool",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetUpgradeCostPicked",
+      "ReturnType": "CBuildCost",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetUpgradeCostPickedMainBuildingOnly",
+      "ReturnType": "CBuildCost",
+      "Arguments": {}
+    }
+  ],
+  "CBuildModeManager": [
+    {
+      "Alias": "GetIsDefaultMode",
+      "ReturnType": "bool",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetIsMoveMode",
+      "ReturnType": "bool",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetIsRailwayMode",
+      "ReturnType": "bool",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetIsStreetMode",
+      "ReturnType": "bool",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetIsTreeMode",
+      "ReturnType": "bool",
+      "Arguments": {}
+    }
+  ],
+  "CCameraSequenceManager": [
+    {
+      "Alias": "SetStartCameraSequence",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    }
+  ],
+  "CCheatManager": [
+    {
+      "Alias": "SetTriggerCheatByName",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "string"
+        }
+      }
+    },
+    {
+      "Alias": "SetTriggerCheatByNameWithArgs",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": null
+        },
+        "arg2": {
+          "Type": null
+        }
+      }
+    },
+    {
+      "Alias": "ToggleInGameDebugCheatPage",
+      "ReturnType": "void",
+      "Arguments": {}
+    }
+  ],
+  "CConditionCameraMovement": [
+    {
+      "Alias": "GetAchievedPercentage",
+      "ReturnType": "StatsValueParameter",
+      "Arguments": {}
+    }
+  ],
+  "CCorporationDlcUpgradeManager": [
+    {
+      "Alias": "SetToggleDLCActivation",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    }
+  ],
+  "CDebugRenderManager": [
+    {
+      "Alias": "ListTypes",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "string"
+        }
+      }
+    },
+    {
+      "Alias": "OnClickEvent",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "SetMemoryDebugBreakType",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "string"
+        }
+      }
+    },
+    {
+      "Alias": "StartPerformanceTracking",
+      "ReturnType": "void",
+      "Arguments": {}
+    },
+    {
+      "Alias": "StopPerformanceTracking",
+      "ReturnType": "void",
+      "Arguments": {}
+    },
+    {
+      "Alias": "WritePerformanceTracking",
+      "ReturnType": "void",
+      "Arguments": {}
+    }
+  ],
+  "CEconomyStatisticManager": [
+    {
+      "Alias": "GetItemOwned",
+      "ReturnType": "bool",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "SetDebugEnabled",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "bool"
+        }
+      }
+    },
+    {
+      "Alias": "SetSelectedItem",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    }
+  ],
+  "CEngineMetricInfos": [
+    {
+      "Alias": "SetUpdatePropertyMeshStatistic",
+      "ReturnType": "void",
+      "Arguments": {}
+    }
+  ],
+  "CGameManager": [
+    {
+      "Alias": "PushSavegameQuota",
+      "ReturnType": "void",
+      "Arguments": null
+    },
+    {
+      "Alias": "SetDebugSaveWithoutProperty",
+      "ReturnType": "void",
+      "Arguments": {}
+    },
+    {
+      "Alias": "SetStartSessionLoad",
+      "ReturnType": "void",
+      "Arguments": null
+    }
+  ],
+  "CGameObject": [
+    {
+      "Alias": "GetBombarder",
+      "ReturnType": "CPropertyBombarder",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetEcoProvider",
+      "ReturnType": "CPropertyEcoSystemProvider",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetHacienda",
+      "ReturnType": "CPropertyHacienda",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetIrrigationSouce",
+      "ReturnType": "CPropertyIrrigationSource",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetIsKontor",
+      "ReturnType": "bool",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetIsProduction",
+      "ReturnType": "bool",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetIsWarehouse",
+      "ReturnType": "bool",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetRandomMapObject",
+      "ReturnType": "CPropertyRandomMapObject",
+      "Arguments": {}
+    }
+  ],
+  "CGameObjectManager": [
+    {
+      "Alias": "GetObjectAnyState",
+      "ReturnType": "CGameObject",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    }
+  ],
+  "CGamePlayRecorder": [
+    {
+      "Alias": "SetAddToComplexFilter",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        },
+        "arg2": {
+          "Type": "int"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "SetClearComplexFilter",
+      "ReturnType": "void",
+      "Arguments": {}
+    },
+    {
+      "Alias": "SetEditSimpleFilter",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": null
+        },
+        "arg2": {
+          "Type": null
+        }
+      }
+    },
+    {
+      "Alias": "SetEnableEventStringChecks",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": null
+        },
+        "arg2": {
+          "Type": null
+        }
+      }
+    },
+    {
+      "Alias": "SetEnableVehicleChecks",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "bool"
+        }
+      }
+    },
+    {
+      "Alias": "SetRemoveFromComplexFilter",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "SetSaveFilter",
+      "ReturnType": "void",
+      "Arguments": {}
+    },
+    {
+      "Alias": "SetSelectComplexOption",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "SetSelectSubPage",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    }
+  ],
+  "CGameSetupManager": [
+    {
+      "Alias": "GetCompanyName",
+      "ReturnType": "rdsdk::CRDString",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetIsCreativeMode",
+      "ReturnType": "bool",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetIsNextCreativeMode",
+      "ReturnType": "bool",
+      "Arguments": {}
+    },
+    {
+      "Alias": "SetSaveSettingsConsole",
+      "ReturnType": "void",
+      "Arguments": {}
+    }
+  ],
+  "CGameToolOneDataHelper": [
+    {
+      "Alias": "GetCanBuildingEquipItems",
+      "ReturnType": "bool",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetFirstPartyServiceName",
+      "ReturnType": "rdsdk::CRDStringW",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetFirstPartySubscriptionServiceName",
+      "ReturnType": "rdsdk::CRDStringW",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetIsConstructionMenuSubCategoryAsset",
+      "ReturnType": "bool",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "SetPlotConstructionMenuContent",
+      "ReturnType": "void",
+      "Arguments": {}
+    },
+    {
+      "Alias": "SetTriggerRevertScenarios",
+      "ReturnType": "void",
+      "Arguments": {}
+    },
+    {
+      "Alias": "SetTriggerScenarioTest",
+      "ReturnType": "void",
+      "Arguments": null
+    }
+  ],
+  "CGamepadActionManager": [
+    {
+      "Alias": "GetGamepadActionTooltip",
+      "ReturnType": "rdsdk::CRDStringW",
+      "Arguments": {
+        "arg1": {
+          "Type": "string"
+        }
+      }
+    },
+    {
+      "Alias": "GetGamepadButtonTooltip",
+      "ReturnType": "rdsdk::CRDStringW",
+      "Arguments": {
+        "arg1": {
+          "Type": "string"
+        }
+      }
+    }
+  ],
+  "CGlobalCheats": [
+    {
+      "Alias": "ToggleGearPerfProfiler",
+      "ReturnType": "void",
+      "Arguments": {}
+    }
+  ],
+  "CGreenGameJamHelper": [
+    {
+      "Alias": "GetHarshAirEventActive",
+      "ReturnType": "bool",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetHarshEventActive",
+      "ReturnType": "bool",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetHarshSoilEventActive",
+      "ReturnType": "bool",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetHarshWaterEventActive",
+      "ReturnType": "bool",
+      "Arguments": {}
+    }
+  ],
+  "CIncidentManager": [
+    {
+      "Alias": "DebugIncidentLookAt",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    }
+  ],
+  "CItemAsset": [
+    {
+      "Alias": "GetGoodConsumptionIncreasedAmountInPercent",
+      "ReturnType": "float",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetGoodConsumptionIncreasedCount",
+      "ReturnType": "int",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetGoodConsumptionIncreasedNeed",
+      "ReturnType": "int",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    }
+  ],
+  "CMetaGameLoader": [
+    {
+      "Alias": "PushSavegameQuota",
+      "ReturnType": "void",
+      "Arguments": null
+    }
+  ],
+  "CMetaMoneyManager": [
+    {
+      "Alias": "GetTradeIncome",
+      "ReturnType": "int",
+      "Arguments": {}
+    }
+  ],
+  "CMetaPropertyInfluence": [
+    {
+      "Alias": "GetHaciendaInfluence",
+      "ReturnType": "int",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetMonumentEventInfluence",
+      "ReturnType": "int",
+      "Arguments": {}
+    }
+  ],
+  "CModManager": [
+    {
+      "Alias": "AuthenticateUserEmail",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "string"
+        }
+      }
+    },
+    {
+      "Alias": "ExecuteDebugCommand",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        },
+        "arg2": {
+          "Type": "int"
+        },
+        "arg3": {
+          "Type": "int"
+        },
+        "arg4": {
+          "Type": "int"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetModName",
+      "ReturnType": "rdsdk::CRDString",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "IsModInstalled",
+      "ReturnType": "bool",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "IsModSubscribed",
+      "ReturnType": "bool",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "ListMods",
+      "ReturnType": "void",
+      "Arguments": {}
+    },
+    {
+      "Alias": "RequestEmailAuthCode",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "string"
+        }
+      }
+    }
+  ],
+  "CNotificationManager": [
+    {
+      "Alias": "JumpToLastNotification",
+      "ReturnType": "void",
+      "Arguments": {}
+    }
+  ],
+  "CNotificationTypeCharacter": [
+    {
+      "Alias": "GetQuestID",
+      "ReturnType": "int",
+      "Arguments": {}
+    }
+  ],
+  "COnlineManager": [
+    {
+      "Alias": "GetFirstPartyAvailability",
+      "ReturnType": "bool",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetFirstPartySignedIn",
+      "ReturnType": "bool",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetLastSwapRequester",
+      "ReturnType": "rdsdk::CRDString",
+      "Arguments": {}
+    }
+  ],
+  "COptionsManager": [
+    {
+      "Alias": "GetAudioLanguageName",
+      "ReturnType": "rdsdk::CRDStringW",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetAudioNotificationSubtitleVisibility",
+      "ReturnType": "bool",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetAutoSaveLimit",
+      "ReturnType": "int",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetBuildModeDragTypeDefault",
+      "ReturnType": "int",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetBuildModeDragTypeFields",
+      "ReturnType": "int",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetBuildModeDragTypeStreet",
+      "ReturnType": "int",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetCameraAutoFastMoveAccelerationDelay",
+      "ReturnType": "float",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetCameraAutoFastMoveAccelerationDelayValue",
+      "ReturnType": "float",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetCameraAutoFastMoveAccelerationDuration",
+      "ReturnType": "float",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetCameraAutoFastMoveAccelerationDurationValue",
+      "ReturnType": "float",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetCameraAutoFastMoveEnabled",
+      "ReturnType": "bool",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetCameraBuildModePanSpeedMultiplier",
+      "ReturnType": "float",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetCameraBuildModePanSpeedMultiplierValue",
+      "ReturnType": "float",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetCameraModifierToggleEnabled",
+      "ReturnType": "bool",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetCombatMusicDisabled",
+      "ReturnType": "bool",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetControllerCameraFastMoveSpeedMultiplier",
+      "ReturnType": "float",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetControllerCameraFastMoveSpeedMultiplierValue",
+      "ReturnType": "float",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetControllerCameraPanSpeedMultiplier",
+      "ReturnType": "float",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetControllerCameraPanSpeedMultiplierValue",
+      "ReturnType": "float",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetControllerCameraRotateSpeedMultiplier",
+      "ReturnType": "float",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetControllerCameraRotateSpeedMultiplierValue",
+      "ReturnType": "float",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetControllerCameraZoomSpeedMultiplier",
+      "ReturnType": "float",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetControllerCameraZoomSpeedMultiplierValue",
+      "ReturnType": "float",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetControllerInnerDeadzoneLeft",
+      "ReturnType": "float",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetControllerInnerDeadzoneLeftValue",
+      "ReturnType": "float",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetControllerInnerDeadzoneRight",
+      "ReturnType": "float",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetControllerInnerDeadzoneRightValue",
+      "ReturnType": "float",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetControllerInvertAxisFpsX",
+      "ReturnType": "bool",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetControllerInvertAxisFpsY",
+      "ReturnType": "bool",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetControllerInvertAxisMoveX",
+      "ReturnType": "bool",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetControllerInvertAxisMoveY",
+      "ReturnType": "bool",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetControllerInvertAxisPanX",
+      "ReturnType": "bool",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetControllerInvertAxisPanY",
+      "ReturnType": "bool",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetControllerInvertAxisRotate",
+      "ReturnType": "bool",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetControllerInvertAxisTilt",
+      "ReturnType": "bool",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetControllerInvertAxisZoom",
+      "ReturnType": "bool",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetControllerLongPressDuration",
+      "ReturnType": "float",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetControllerLongPressDurationText",
+      "ReturnType": "rdsdk::CRDStringW",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetControllerLongPressDurationValue",
+      "ReturnType": "float",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetControllerOuterDeadzoneLeft",
+      "ReturnType": "float",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetControllerOuterDeadzoneLeftValue",
+      "ReturnType": "float",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetControllerOuterDeadzoneRight",
+      "ReturnType": "float",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetControllerOuterDeadzoneRightValue",
+      "ReturnType": "float",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetControllerShortPressDuration",
+      "ReturnType": "float",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetControllerShortPressDurationText",
+      "ReturnType": "rdsdk::CRDStringW",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetControllerShortPressDurationValue",
+      "ReturnType": "float",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetControllerTriggerSensitivity",
+      "ReturnType": "float",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetControllerTriggerSensitivityValue",
+      "ReturnType": "float",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetControllerVibrationIntensity",
+      "ReturnType": "float",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetEnableAdvancedButtonMapping",
+      "ReturnType": "bool",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetEnableSelectionWheelStickySelection",
+      "ReturnType": "bool",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetEnableStampFeature",
+      "ReturnType": "bool",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetHighContrastEnabled",
+      "ReturnType": "bool",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetIsMinimapRotationEnabled",
+      "ReturnType": "bool",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetIsMinimapUseIslandData",
+      "ReturnType": "bool",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetProductionFlyoutsDisabled",
+      "ReturnType": "bool",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetRadialMenuMaxEntries",
+      "ReturnType": "int",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetSetSailButtonEnabled",
+      "ReturnType": "bool",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetShipSelectionToggleEnabled",
+      "ReturnType": "bool",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetSolidTextBackgroundsEnabled",
+      "ReturnType": "bool",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetSwapAnalogSticks",
+      "ReturnType": "bool",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetSwapTriggerAndShoulderButtons",
+      "ReturnType": "bool",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetTextLanguageName",
+      "ReturnType": "rdsdk::CRDStringW",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetTextSize",
+      "ReturnType": "int",
+      "Arguments": {}
+    },
+    {
+      "Alias": "OnButtonRemappingElementEvent",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        },
+        "arg2": {
+          "Type": "int"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "OnLanguageConsoleButtonEvent",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "bool"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "SetAudioNotificationSubtitleVisibility",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "bool"
+        }
+      }
+    },
+    {
+      "Alias": "SetAutoSaveLimit",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "SetBuildModeDragTypeDefault",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "SetBuildModeDragTypeFields",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "SetBuildModeDragTypeStreet",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "SetCameraAutoFastMoveAccelerationDelay",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "float"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "SetCameraAutoFastMoveAccelerationDuration",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "float"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "SetCameraAutoFastMoveEnabled",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "bool"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "SetCameraBuildModePanSpeedMultiplier",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "float"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "SetCameraModifierToggleEnabled",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "bool"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "SetCombatMusicDisabled",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "bool"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "SetControllerCameraFastMoveSpeedMultiplier",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "float"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "SetControllerCameraPanSpeedMultiplier",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "float"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "SetControllerCameraRotateSpeedMultiplier",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "float"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "SetControllerCameraZoomSpeedMultiplier",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "float"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "SetControllerInnerDeadzoneLeft",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "float"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "SetControllerInnerDeadzoneRight",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "float"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "SetControllerInvertAxisFpsX",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "bool"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "SetControllerInvertAxisFpsY",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "bool"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "SetControllerInvertAxisMoveX",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "bool"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "SetControllerInvertAxisMoveY",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "bool"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "SetControllerInvertAxisPanX",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "bool"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "SetControllerInvertAxisPanY",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "bool"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "SetControllerInvertAxisRotate",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "bool"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "SetControllerInvertAxisTilt",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "bool"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "SetControllerInvertAxisZoom",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "bool"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "SetControllerLongPressDuration",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "float"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "SetControllerOuterDeadzoneLeft",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "float"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "SetControllerOuterDeadzoneRight",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "float"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "SetControllerShortPressDuration",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "float"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "SetControllerTriggerSensitivity",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "float"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "SetControllerVibrationIntensity",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "float"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "SetEnableAdvancedButtonMapping",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "bool"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "SetEnableSelectionWheelStickySelection",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "bool"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "SetEnableStampFeature",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "bool"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "SetHighContrastEnabled",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "bool"
+        }
+      }
+    },
+    {
+      "Alias": "SetIsMinimapRotationEnabled",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "bool"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "SetIsMinimapUseIslandData",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "bool"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "SetProductionFlyoutsDisabled",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "bool"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "SetRadialMenuMaxEntries",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "SetSetSailButtonEnabled",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "bool"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "SetShipSelectionToggleEnabled",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "bool"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "SetSolidTextBackgroundsEnabled",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "bool"
+        }
+      }
+    },
+    {
+      "Alias": "SetSwapAnalogSticks",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "bool"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "SetSwapTriggerAndShoulderButtons",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "bool"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "SetTextSize",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    }
+  ],
+  "CParticipantManager": [
+    {
+      "Alias": "SetChangeParticipantReputationTo",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        },
+        "arg2": {
+          "Type": "int"
+        },
+        "arg3": {
+          "Type": "int"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    }
+  ],
+  "CPassiveTradeController": [
+    {
+      "Alias": "GetDetailBuyPrice",
+      "ReturnType": "int",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetDetailSellPrice",
+      "ReturnType": "int",
+      "Arguments": null
+    }
+  ],
+  "CProductAsset": [
+    {
+      "Alias": "GetCanBeProducedInRegion",
+      "ReturnType": "bool",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    }
+  ],
+  "CPropertyAttackable": [
+    {
+      "Alias": "CheatRemainingEffectTime",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetIsPartOfActiveStatusEffectChain",
+      "ReturnType": "bool",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetRemainingStatusEffectDuration",
+      "ReturnType": "__int64",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetStatusEffectChainStage",
+      "ReturnType": "int",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetStatusEffectChainStageCount",
+      "ReturnType": "int",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    }
+  ],
+  "CPropertyBombarder": [
+    {
+      "Alias": "CancelArming",
+      "ReturnType": "void",
+      "Arguments": {}
+    },
+    {
+      "Alias": "CancelBombardement",
+      "ReturnType": "void",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetShaftCount",
+      "ReturnType": "int",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "SetArmed",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "SetBarrageSize",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        },
+        "arg2": {
+          "Type": "int"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "StartArming",
+      "ReturnType": "void",
+      "Arguments": {}
+    },
+    {
+      "Alias": "StartTargetMode",
+      "ReturnType": "void",
+      "Arguments": {}
+    },
+    {
+      "Alias": "ToggleConsumption",
+      "ReturnType": "void",
+      "Arguments": {}
+    }
+  ],
+  "CPropertyCommandQueue": [
+    {
+      "Alias": "GetUI_HasLostTarget",
+      "ReturnType": "bool",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetUI_IsBombarding",
+      "ReturnType": "bool",
+      "Arguments": {}
+    }
+  ],
+  "CPropertyEcoSystemProvider": [
+    {
+      "Alias": "GetCurrentDelta",
+      "ReturnType": "float",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetMaxMonoCulture",
+      "ReturnType": "int",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetNegativeMonoCulture",
+      "ReturnType": "float",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetPositiveMonoCulture",
+      "ReturnType": "float",
+      "Arguments": {}
+    }
+  ],
+  "CPropertyFactory7": [
+    {
+      "Alias": "GetPostboxProductivity",
+      "ReturnType": "float",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetPostboxResidents",
+      "ReturnType": "int",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetTeleportsProducedGoodsDirectlyIntoAreaStorage",
+      "ReturnType": "bool",
+      "Arguments": {}
+    }
+  ],
+  "CPropertyFreeAreaProductivity": [
+    {
+      "Alias": "GetNeededTreeCount",
+      "ReturnType": "int",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetTreeCount",
+      "ReturnType": "int",
+      "Arguments": {}
+    }
+  ],
+  "CPropertyHacienda": [
+    {
+      "Alias": "GetIsPolicyUnlocked",
+      "ReturnType": "bool",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetNextRadiusRequirement",
+      "ReturnType": "int",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetRequiredAttractivenessForPolicy",
+      "ReturnType": "int",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    }
+  ],
+  "CPropertyIrrigationSource": [
+    {
+      "Alias": "GetBaseCapacity",
+      "ReturnType": "int",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetCurentCapacity",
+      "ReturnType": "int",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetCurrentDynamicCapacity",
+      "ReturnType": "int",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetMaxDynamicCapacity",
+      "ReturnType": "int",
+      "Arguments": {}
+    }
+  ],
+  "CPropertyItemContainer": [
+    {
+      "Alias": "GetCanEquipItems",
+      "ReturnType": "bool",
+      "Arguments": {}
+    }
+  ],
+  "CPropertyModuleOwner": [
+    {
+      "Alias": "GetCosmeticModuleCountIncludingPreview",
+      "ReturnType": "int",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetCosmeticModuleLimit",
+      "ReturnType": "int",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetFertilizerModule",
+      "ReturnType": "CGameObject",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetHasFertilizerModule",
+      "ReturnType": "bool",
+      "Arguments": {}
+    }
+  ],
+  "CPropertyMonument": [
+    {
+      "Alias": "GetPostboxProductivity",
+      "ReturnType": "float",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetPostboxResidents",
+      "ReturnType": "int",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetTeleportsProducedGoodsDirectlyIntoAreaStorage",
+      "ReturnType": "bool",
+      "Arguments": {}
+    }
+  ],
+  "CPropertyRandomMapObject": [
+    {
+      "Alias": "GetResourceAmount",
+      "ReturnType": "int",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetResourceCapacity",
+      "ReturnType": "int",
+      "Arguments": {}
+    },
+    {
+      "Alias": "SetFiniteResourceAmount",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "number"
+        }
+      }
+    }
+  ],
+  "CPropertyResidence7": [
+    {
+      "Alias": "GetResidentMaxFromBonusNeeds",
+      "ReturnType": "int",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetSameHeightGoodViewInfluence",
+      "ReturnType": "int",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetTargetResidentsFromBaseNeeds",
+      "ReturnType": "int",
+      "Arguments": {}
+    }
+  ],
+  "CPropertyTradeRouteVehicle": [
+    {
+      "Alias": "GetLoadingSpeedFactor",
+      "ReturnType": "float",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetOnCharterRoute",
+      "ReturnType": "bool",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetOnMailRoute",
+      "ReturnType": "bool",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetOnOilRoute",
+      "ReturnType": "bool",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetOnRegularRoute",
+      "ReturnType": "bool",
+      "Arguments": {}
+    }
+  ],
+  "CQuestInstance": [
+    {
+      "Alias": "GetQuestObjectives",
+      "ReturnType": "CQuestObjectiveList",
+      "Arguments": {}
+    }
+  ],
+  "CQuestManager": [
+    {
+      "Alias": "CheatResetQuestByGUIDNet",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "CheatResetQuestNet",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "EnableQuestPoolForCurrentPlayer",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": null
+        },
+        "arg2": {
+          "Type": null
+        }
+      }
+    }
+  ],
+  "CRecordingManager": [
+    {
+      "Alias": "SetFeatureEnabled",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": null
+        },
+        "arg2": {
+          "Type": null
+        }
+      }
+    },
+    {
+      "Alias": "SetNeverCleanUpFlag",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "bool"
+        }
+      }
+    },
+    {
+      "Alias": "SetSelectSubPage",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "SetSpawnEnemyShip",
+      "ReturnType": "void",
+      "Arguments": {}
+    }
+  ],
+  "CRecordingPlayer": [
+    {
+      "Alias": "SetEnableRerecording",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "bool"
+        }
+      }
+    },
+    {
+      "Alias": "SetSilentSuccessChecks",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "bool"
+        }
+      }
+    }
+  ],
+  "CSavegameManager": [
+    {
+      "Alias": "DownloadLiveSavegames",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetTimeSinceSaving",
+      "ReturnType": "double",
+      "Arguments": {}
+    },
+    {
+      "Alias": "ResetLiveSavegamesSourceFolder",
+      "ReturnType": "void",
+      "Arguments": {}
+    },
+    {
+      "Alias": "SetLiveSavegamesSourceFolder",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "string"
+        }
+      }
+    },
+    {
+      "Alias": "SortLiveSavegames",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "UpdateLiveSavegames",
+      "ReturnType": "void",
+      "Arguments": {}
+    }
+  ],
+  "CScenarioItemTradeManager": [
+    {
+      "Alias": "CancelItemTransfer",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": null
+        }
+      }
+    },
+    {
+      "Alias": "ConfirmItemTransfer",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": null
+        }
+      }
+    },
+    {
+      "Alias": "SpawnItemTraderAtSelection",
+      "ReturnType": "void",
+      "Arguments": {}
+    }
+  ],
+  "CScenarioManager": [
+    {
+      "Alias": "GetBadgeAchievedAtAll",
+      "ReturnType": "bool",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetBadgeAchievedFirstTimeThisRun",
+      "ReturnType": "bool",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetBadgeAchievedThisRun",
+      "ReturnType": "bool",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetGGJ",
+      "ReturnType": "CGreenGameJamHelper",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetMedalAchievedAtAll",
+      "ReturnType": "bool",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetMedalAchievedFirstTimeThisRun",
+      "ReturnType": "bool",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetMedalAchievedThisRun",
+      "ReturnType": "bool",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetScenarioGUID",
+      "ReturnType": "int",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetScenarioName",
+      "ReturnType": "int",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "ResetLastSeenPromotion",
+      "ReturnType": "void",
+      "Arguments": {}
+    },
+    {
+      "Alias": "ResetScenario",
+      "ReturnType": "void",
+      "Arguments": {}
+    },
+    {
+      "Alias": "SaveAccount",
+      "ReturnType": "void",
+      "Arguments": {}
+    },
+    {
+      "Alias": "SetMedalReached",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        },
+        "arg2": {
+          "Type": "int"
+        },
+        "arg3": {
+          "Type": "bool"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "SetResetBadges",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    }
+  ],
+  "CScenarioWorkshopManager": [
+    {
+      "Alias": "CheatRubberDots",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetOwnedItemCount",
+      "ReturnType": "int",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetOwnedPackageCount",
+      "ReturnType": "int",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "IsGUIDPackageContent",
+      "ReturnType": "bool",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "ReRecover",
+      "ReturnType": "void",
+      "Arguments": {}
+    },
+    {
+      "Alias": "ResetBoughtItems",
+      "ReturnType": "void",
+      "Arguments": {}
+    },
+    {
+      "Alias": "ResetRubberDots",
+      "ReturnType": "void",
+      "Arguments": {}
+    },
+    {
+      "Alias": "ResetSawGrandGalleryIntro",
+      "ReturnType": "void",
+      "Arguments": {}
+    },
+    {
+      "Alias": "ResetScenarioWorkshopPackage",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "TryAddScenarioWorkshopPackagesToSession",
+      "ReturnType": "void",
+      "Arguments": null
+    },
+    {
+      "Alias": "TryBuyScenarioWorkshopPackage",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        },
+        "arg2": {
+          "Type": "int"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    }
+  ],
+  "CScriptManager": [
+    {
+      "Alias": "SetEnablePython",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "bool"
+        }
+      }
+    }
+  ],
+  "CSeasonManager": [
+    {
+      "Alias": "GetActiveSeason",
+      "ReturnType": "int",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetCurrentSeasonAllGoods",
+      "ReturnType": "bool",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetCurrentSeasonFluffText",
+      "ReturnType": "rdsdk::CRDStringW",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetCurrentSeasonTradeBuff",
+      "ReturnType": "int",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetCurrentSeasonTradeGoodsFluff",
+      "ReturnType": "rdsdk::CRDStringW",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetCurrentSeasonTradeGoodsName",
+      "ReturnType": "rdsdk::CRDStringW",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetNextSeason",
+      "ReturnType": "int",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetNextSeasonFluffText",
+      "ReturnType": "rdsdk::CRDStringW",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetNextSeasonName",
+      "ReturnType": "rdsdk::CRDStringW",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetNextSeasonType",
+      "ReturnType": "rdsdk::CRDStringW",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetRemainingSeasonTime",
+      "ReturnType": "__int64",
+      "Arguments": {}
+    },
+    {
+      "Alias": "SetCheatEndCurrentSeasonIn20s",
+      "ReturnType": "void",
+      "Arguments": {}
+    },
+    {
+      "Alias": "SetCheatOverwriteNextSeason",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        },
+        "arg2": {
+          "Type": "unsigned int"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "SetCheatToggleSkipVisualUpdates",
+      "ReturnType": "void",
+      "Arguments": {}
+    },
+    {
+      "Alias": "SetEnabled",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "bool"
+        }
+      }
+    }
+  ],
+  "CSessionCameraManager": [
+    {
+      "Alias": "SetDebugLookAtPosX",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "number"
+        }
+      }
+    },
+    {
+      "Alias": "SetDebugLookAtPosZ",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "number"
+        }
+      }
+    },
+    {
+      "Alias": "SwitchControl",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    }
+  ],
+  "CSessionCooldownManager": [
+    {
+      "Alias": "GetMonumentEventAreaName",
+      "ReturnType": "rdsdk::CRDStringW",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetMonumentEventBlocked",
+      "ReturnType": "bool",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetMonumentEventRemainingCooldown",
+      "ReturnType": "__int64",
+      "Arguments": {}
+    }
+  ],
+  "CSessionFeedbackManager": [
+    {
+      "Alias": "ToggleCollectDebugTimestamps",
+      "ReturnType": "void",
+      "Arguments": {}
+    }
+  ],
+  "CStampManager": [
+    {
+      "Alias": "GetStampIcon",
+      "ReturnType": "int",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetStampName",
+      "ReturnType": "rdsdk::CRDStringW",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "SetBuildStamp",
+      "ReturnType": "void",
+      "Arguments": {}
+    },
+    {
+      "Alias": "SetCreateStamp",
+      "ReturnType": "void",
+      "Arguments": {}
+    }
+  ],
+  "CTargetManager": [
+    {
+      "Alias": "GetUpgradeContainsOnlyStreets",
+      "ReturnType": "bool",
+      "Arguments": {}
+    }
+  ],
+  "CTerrainManager": [
+    {
+      "Alias": "ToggleRiverDebugDraw",
+      "ReturnType": "void",
+      "Arguments": {}
+    }
+  ],
+  "CToolOneTextHelper": [
+    {
+      "Alias": "GetAffectedByWind",
+      "ReturnType": "bool",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetBaseSpeed",
+      "ReturnType": "float",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetBaseSpeed_MaxWindSlowdown",
+      "ReturnType": "float",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetBaseSpeed_MaxWindSpeedup",
+      "ReturnType": "float",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetBombardementTargetText",
+      "ReturnType": "int",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetDLCIcon",
+      "ReturnType": "rdsdk::CRDStringW",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetDLCName",
+      "ReturnType": "rdsdk::CRDStringW",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetDowngradePaybackSelected",
+      "ReturnType": "CBuildCost",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetEffectivityPercentage",
+      "ReturnType": "float",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetEffectivityTargetGroup",
+      "ReturnType": "int",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetGetProductInProductionRegionListDLC",
+      "ReturnType": "int",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        },
+        "arg2": {
+          "Type": "int"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetHasEffectivitiy",
+      "ReturnType": "bool",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetHasStatusEffectChain",
+      "ReturnType": "bool",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetIsAnyModule",
+      "ReturnType": "bool",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetIsBombardementAmmo",
+      "ReturnType": "bool",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetIsMailProduct",
+      "ReturnType": "bool",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetIsMainModule",
+      "ReturnType": "bool",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetIsOrnamentalPack",
+      "ReturnType": "bool",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetIsProductInCurrentProductionRegionList",
+      "ReturnType": "bool",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetIsProductInProductionRegionList",
+      "ReturnType": "bool",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        },
+        "arg2": {
+          "Type": "int"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetPermitSource",
+      "ReturnType": "int",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetRequiredDlcForAsset",
+      "ReturnType": "int",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetSelectionContainsDropGood",
+      "ReturnType": "bool",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetSelectionControlledByCoopPartner",
+      "ReturnType": "bool",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetShaftCount",
+      "ReturnType": "int",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetSkinCategoryDescription",
+      "ReturnType": "CAsset",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetStatusEffectChainDescription",
+      "ReturnType": "int",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetStatusEffectChainDuration",
+      "ReturnType": "__int64",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetWeaponIcon",
+      "ReturnType": "int",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    }
+  ],
+  "CUIBindings": [
+    {
+      "Alias": "OpenInfluencePopUp",
+      "ReturnType": "void",
+      "Arguments": {}
+    },
+    {
+      "Alias": "ResetUIProfilingSceneNameFilter",
+      "ReturnType": "void",
+      "Arguments": {}
+    },
+    {
+      "Alias": "SetUIProfilingSceneNameFilter",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": null
+        },
+        "arg2": {
+          "Type": null
+        }
+      }
+    },
+    {
+      "Alias": "SimulateGamepadInUI",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "SimulatePlatformInUI",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "ToggleDebugAlwaysShowReward",
+      "ReturnType": "void",
+      "Arguments": {}
+    },
+    {
+      "Alias": "ToggleDebugUI",
+      "ReturnType": "void",
+      "Arguments": {}
+    },
+    {
+      "Alias": "ToggleHighlightDynamicButtonPrompts",
+      "ReturnType": "void",
+      "Arguments": {}
+    },
+    {
+      "Alias": "ToggleRotatingCameraViewWithoutSlot",
+      "ReturnType": "void",
+      "Arguments": {}
+    },
+    {
+      "Alias": "ToggleUiPlayground",
+      "ReturnType": "void",
+      "Arguments": {}
+    }
+  ],
+  "CWeatherManager": [
+    {
+      "Alias": "ForcePreset",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        },
+        "arg2": {
+          "Type": "int"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    }
+  ],
+  "CWinLoseManager": [
+    {
+      "Alias": "CheatScenarioFinished",
+      "ReturnType": "void",
+      "Arguments": {}
+    }
+  ],
+  "DemandedGood": [
+    {
+      "Alias": "GetProduct",
+      "ReturnType": "int",
+      "Arguments": {}
+    }
+  ],
+  "TextSourceRoots": [
+    {
+      "Alias": "GetAccount",
+      "ReturnType": "CAccountManager",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetAreaManagerByIslandGUID",
+      "ReturnType": "CAreaManager",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetBaseSpeed",
+      "ReturnType": "float",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetBaseSpeed_MaxWindSlowdown",
+      "ReturnType": "float",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetBaseSpeed_MaxWindSpeedup",
+      "ReturnType": "float",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetCameraSequenceManager",
+      "ReturnType": "CCameraSequenceManager",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetCooldown",
+      "ReturnType": "CSessionCooldownManager",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetEcoDeltaCausedBy",
+      "ReturnType": "float",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetEcoQualityIcon",
+      "ReturnType": "int",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetEcoQualityIndexCausedBy",
+      "ReturnType": "int",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetGamepadActionManager",
+      "ReturnType": "CGamepadActionManager",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetIsEcoImpactCausedBy",
+      "ReturnType": "bool",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetIsGamepadModeActive",
+      "ReturnType": "bool",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetIsNintendoProControllerActive",
+      "ReturnType": "bool",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetIsPassiveTradeFeatureEnabled",
+      "ReturnType": "bool",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetLoadingSpeedFactorForGUID",
+      "ReturnType": "float",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetModInfo",
+      "ReturnType": "CModInfo",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetMods",
+      "ReturnType": "CModManager",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetPlayerHasLostTargetShip",
+      "ReturnType": "bool",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetScenarioItemTrade",
+      "ReturnType": "CScenarioItemTradeManager",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetScenarioWorkshop",
+      "ReturnType": "CScenarioWorkshopManager",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetScenarios",
+      "ReturnType": "CScenarioManager",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetSeason",
+      "ReturnType": "CSeasonManager",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetSessionTransferSpeedFactorForGUID",
+      "ReturnType": "float",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "GetStamp",
+      "ReturnType": "CStampManager",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "HideUndiscoverVisuals",
+      "ReturnType": "void",
+      "Arguments": {
+        "arg1": {
+          "Type": "bool"
+        }
+      },
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    },
+    {
+      "Alias": "SetToggleEnable",
+      "ReturnType": "void",
+      "Arguments": {},
+      "Comment": "Argument types from the native binding. Lua acceptance unverified."
+    }
+  ],
+  "VirtualSpaceBuilding": [
+    {
+      "Alias": "GetIsCreativeModeOrnament",
+      "ReturnType": "bool",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetIsOilHarbor",
+      "ReturnType": "bool",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetIsOilStorage",
+      "ReturnType": "bool",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetIsRailway",
+      "ReturnType": "bool",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    }
+  ],
+  "VirtualSpaceHeatProvider": [
+    {
+      "Alias": "GetPostboxProductivity",
+      "ReturnType": "float",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetPostboxResidents",
+      "ReturnType": "int",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetTeleportsProducedGoodsDirectlyIntoAreaStorage",
+      "ReturnType": "bool",
+      "Arguments": {}
+    }
+  ],
+  "VirtualSpacePostManScenario": [
+    {
+      "Alias": "UnpauseBonusNeeds",
+      "ReturnType": "void",
+      "Arguments": {}
+    }
+  ],
+  "VirtualSpaceScenario": [
+    {
+      "Alias": "SCenarioResetDescriptionInfotipText",
+      "ReturnType": "int",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    }
+  ],
+  "VirtualSpaceScenarios": [
+    {
+      "Alias": "GetBadgeBaseCurrencyReward",
+      "ReturnType": "int",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetBadgeCrypticObjective",
+      "ReturnType": "int",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetBadgeDetailedObjective",
+      "ReturnType": "int",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetBadgeFirstTimeCurrencyRewardBonus",
+      "ReturnType": "int",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetBadgeIcon",
+      "ReturnType": "int",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetBadgeTitle",
+      "ReturnType": "int",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetMedalBaseCurrencyReward",
+      "ReturnType": "int",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetMedalFirstTimeCurrencyRewardBonus",
+      "ReturnType": "int",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetMedalIcon",
+      "ReturnType": "int",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetMedalTitle",
+      "ReturnType": "int",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    }
+  ],
+  "VirtualSpaceSeasons": [
+    {
+      "Alias": "GetSeasonFluff",
+      "ReturnType": "rdsdk::CRDStringW",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    },
+    {
+      "Alias": "GetSeasonName",
+      "ReturnType": "rdsdk::CRDStringW",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    }
+  ],
+  "VirtualSpaceStaticData": [
+    {
+      "Alias": "GetPostManScenario",
+      "ReturnType": "VirtualSpacePostManScenario",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetScenario",
+      "ReturnType": "VirtualSpaceScenario",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetScenarios",
+      "ReturnType": "VirtualSpaceScenarios",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetSeasons",
+      "ReturnType": "VirtualSpaceSeasons",
+      "Arguments": {}
+    },
+    {
+      "Alias": "GetTrainStation",
+      "ReturnType": "VirtualSpaceTrainStation",
+      "Arguments": {}
+    }
+  ],
+  "VirtualSpaceTrainStation": [
+    {
+      "Alias": "GetTrainIncreaseToPreviousTier",
+      "ReturnType": "int",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    }
+  ],
+  "VirtualSpaceUniqueBuildings": [
+    {
+      "Alias": "GetIsUniqueModuleParentMissing",
+      "ReturnType": "bool",
+      "Arguments": {
+        "arg1": {
+          "Type": "int"
+        }
+      }
+    }
+  ]
+}
