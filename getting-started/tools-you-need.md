@@ -57,6 +57,7 @@ You can:
 - [Anno Building-menu Customizer](https://github.com/AsciiBunny/AnnoBuildingmenuCustomizer) (freely customize your building menu; includes vanilla and all mods)
 - [Anno goats](https://github.com/sqwishy/anno_goats) (visualize contents of reward pools)
 - [Anno Mod Baukasten](https://github.com/PlatonischerRebell/Anno-Mod-Baukasten) (German web-based toolbox by PlatonischerRebell: check and compare mod files, find XML and GUID errors before in-game testing, mod package generator (in development))
+- [Anno Mod Comment Explorer](https://github.com/machax350/anno-mod-comment-explorer) (search and filter feedback on a creator's public Anno 1800 or Anno 117 mods on mod.io, read replies and export results; live searches require the user's own mod.io API credentials)
 
 ### Linux
 
